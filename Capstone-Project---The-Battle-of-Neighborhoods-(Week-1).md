@@ -1,7 +1,7 @@
 # Questions 1: Introduction/Business Problem
 ## Determining Which New York City Post Code To Launch a New Spanish Restaurant
 
-A client wishes to determine which area in New York City they should open their new French Restaurant. The restaurant is intended to be an upmarket establishment; however not on the extreme upper end of the scale (Average entrée will be $25-40 USD).
+A client wishes to determine which area in New York City they should open their new Spanish Restaurant. The restaurant is intended to be an upmarket establishment; however not on the extreme upper end of the scale (Average entrée will be $25-40 USD).
 The owner is agnostic to exactly where the restaurant should be, so is open to the restaurant being established in all 5 boroughs.
 The owner is convinced due to the celebrity chef that they have partnered with that they will be successful if the restaurant is created in a location that has a high level of foot traffic. The cost of the property lease or staff is not an issue, provided the location can assure a high number of well to do patrons live/visit the area.
 
@@ -35,7 +35,7 @@ The selected area will have high numbers in all 3 of the above categories.
 However, once the cluster has been identified the selected postcode will be the one that has the lowest [Restaurant] / [Population] number.
 This will represent the postcode that has the lowest number of restaurants to cater to the local population.
 
-Once the target postcode is selected FourSquare will be used to determine that there are no other French restaurants within a 500m radius of the area.
+Once the target postcode is selected FourSquare will be used to determine that there are no other Spanish restaurants within a 500m radius of the area.
 If a Spanish restaurant is in the postcode, then the next most suitable postcode in the cluster will be targeted. This process will be repeated till a postcode without a Spanish restaurant is found. If all postcodes have Spanish restaurants in a 500m radius then the postcode that has the lowest number of Spanish restaurants will be selected.
 
 Once the postcode has been selected to determine the best street within the postcode to establish the restaurant; a histogram will be created of each street in the zip code listing the number of FourSqaure ‘Drinks’, ‘Coffee’ and ‘Shops’ venues on each street. 
