@@ -19,7 +19,7 @@ The following data will be used to determine which area of New York City the res
 * Zip Codes: New York City will be broken down into postcodes to determine the best area to establish the restaurant. http://zipatlas.com/ provides a list of zip codes for this purpose
 * Population by Zip Code: http://zipatlas.com/ provides population in each zip code. The higher the population, the better the target location.
 * Average salary per household: http://zipatlas.com/ provides average salary per household. The higher the average salary, the better the target location.
-* # of Restaurants in Postcode: FourSquare will be used to determine how many restaurants are in each area postcode. A 500m radius will be used as API calls to FourSquare max out at 100. When the results are delivered only venues that have 'restaurant; in the category name will be counted. Fast Food, burger joints, bakeries, etc will not be counted.
+* Number of Restaurants in Postcode: FourSquare will be used to determine how many restaurants are in each area postcode. A 500m radius will be used as API calls to FourSquare max out at 100. When the results are delivered only venues that have 'restaurant; in the category name will be counted. Fast Food, burger joints, bakeries, etc will not be counted.
 
 All rows from this dataset that have '0' in any category will be excluded as the dataset will be incomplete.
 
