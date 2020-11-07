@@ -3,13 +3,13 @@
 
 A client wishes to determine which area in New York City they should open their new Spanish Restaurant. The restaurant is intended to be an upmarket establishment; however not on the extreme upper end of the scale (Average entrée will be $25-40 USD).
 The owner is agnostic to exactly where the restaurant should be, so is open to the restaurant being established in all 5 boroughs.
-The owner is convinced due to the celebrity chef that they have partnered with that they will be successful if the restaurant is created in a location that has a high level of foot traffic. The cost of the property lease or staff is not an issue, provided the location can assure a high number of well to do patrons live/visit the area.
+The owner is convinced due to the celebrity chef that they have partnered with that they will be successful if the restaurant is created in a location that has a high level of foot traffic. The cost of the property lease or staff is not an issue, provided the location has a high number of well to do patrons living/visiting the area.
 
 Important factors for establishing an upmarket restaurant are as follows:
-* The restaurant should be established in an area that has a high number population living the area code. This will provide the restaurant with enough local foot traffic from local residents to ensure its success.
+* The restaurant should be established in an area that has a high number population living the area. This will provide the restaurant with enough local foot traffic from local residents to ensure its success.
 * The area that the restaurant should be established should be safe so people feel safe traveling to the location. Locations where the average salary of the residents is high, generally correlate to areas that have low rate of violent crime.
 * The area should have a local populace with a high average household income. This would entail that the local population would have disposable income to enjoy the services offered by the desired establishment.
-* Certain areas in New York such as West Village, East Village, Soho and Williamsburg are go-to restaurant destinations. This means they enjoy clients who live locally and also benefit from having clients who live outside of the area coming to visit. Consequently, areas that have a high number of other restaurants is a good place to open a new restaurant as these areas are already on the radar of non-local clients.
+* Certain areas in New York such as West Village, East Village, Soho and Williamsburg are go-to restaurant destinations. This means they enjoy clients who live locally and also benefit from having clients who live outside of the area coming to visit. Consequently, areas that have a high number of other restaurants are a good place to open a new restaurant as these areas are already on the radar of non-local clients.
 * The client does not want to open a restaurant in an area that already has many Spanish restaurants. Ideally, no direct competition would ideal, however, the client is prepared to deal with 1 or 2 competitors if other factors are high
 * Setting up a restaurant in areas that have high foot traffic provides free advertising to the establishment. Once an area is selected, the restaurant should be on a street with lots of commerce.
 
@@ -39,5 +39,5 @@ Once the target postcode is selected FourSquare will be used to determine that t
 If a Spanish restaurant is in the postcode, then the next most suitable postcode in the cluster will be targeted. This process will be repeated till a postcode without a Spanish restaurant is found. If all postcodes have Spanish restaurants in a 500m radius then the postcode that has the lowest number of Spanish restaurants will be selected.
 
 Once the postcode has been selected to determine the best street within the postcode to establish the restaurant; a histogram will be created of each street in the zip code listing the number of FourSqaure ‘Drinks’, ‘Coffee’ and ‘Shops’ venues on each street. 
-The street with the highest number of commerce on it would be the best place to establish a restaurant.
+The street with the highest number of commerce on it would be the best place to establish a new restaurant.
 
