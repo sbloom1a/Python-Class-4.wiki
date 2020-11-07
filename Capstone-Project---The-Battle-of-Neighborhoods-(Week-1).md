@@ -16,17 +16,17 @@ Important factors for establishing an upmarket restaurant are as follows:
 # Question 2: Data 
 ## What Data will be used for this analysis
 The following data will be used to determine which area of New York City the restaurant should be established in:
-•	Zip Codes: New York City will be broken down into postcodes to determine the best area to establish the restaurant. http://zipatlas.com/ provides a list of zip codes for this purpose
-•	Population by Zip Code: http://zipatlas.com/ provides population in each zip code. The higher the population, the better the target location.
-•	Average salary per household: http://zipatlas.com/ provides average salary per household. The higher the average salary, the better the target location.
-•	# of Restaurants in Postcode: FourSquare will be used to determine how many restaurants are in each area postcode. A 500m radius will be used as API calls to FourSquare max out at 100. When the results are delivered only venues that have 'restaurant; in the category name will be counted. Fast Food, burger joints, bakeries, etc will not be counted.
+* Zip Codes: New York City will be broken down into postcodes to determine the best area to establish the restaurant. http://zipatlas.com/ provides a list of zip codes for this purpose
+* Population by Zip Code: http://zipatlas.com/ provides population in each zip code. The higher the population, the better the target location.
+* Average salary per household: http://zipatlas.com/ provides average salary per household. The higher the average salary, the better the target location.
+* # of Restaurants in Postcode: FourSquare will be used to determine how many restaurants are in each area postcode. A 500m radius will be used as API calls to FourSquare max out at 100. When the results are delivered only venues that have 'restaurant; in the category name will be counted. Fast Food, burger joints, bakeries, etc will not be counted.
 
 All rows from this dataset that have '0' in any category will be excluded as the dataset will be incomplete.
 
 Based on the above criteria, K-means clustering will be used to determine a set of zip codes that have the following categories:
-•	High local population
-•	High average household income
-•	High number of restaurants in the areas to attract non-local clients
+* High local population
+* High average household income
+* High number of restaurants in the areas to attract non-local clients
 
 The k-mean group size will be set to 10 to determine quite granularly which collection of target postcodes to establish the restaurant.
 These will be manually reviewed and classified to determine which cluster is most suitable.
